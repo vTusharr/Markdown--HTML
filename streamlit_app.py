@@ -29,7 +29,6 @@ This is **bold** and this is _italic_.
 - Item 2
 - Item 3
 
-Want to learn more? [Visit Boot.dev](https://boot.dev)
 
 ![Example image](/images/example.png)
 
@@ -112,8 +111,7 @@ with tab3:
     st.markdown("""
     ## 📝 Static Site Generator
     
-    This is a custom-built static site generator created as part of the 
-    [Boot.dev](https://boot.dev) course on building static site generators in Python.
+    This is a custom-built static site generator 
     
     ### Features:
     
@@ -127,7 +125,7 @@ with tab3:
     
     - **Recursive page generation** - Automatically generates HTML for all markdown files
     
-    - **Configurable base paths** - Deploy to GitHub Pages or any hosting platform
+    - **Configurable base paths** - Deploy 
     
     - **Template system** - Use HTML templates with placeholders
     
